@@ -1,0 +1,30 @@
+.tab-btn {
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #64748b;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  cursor: pointer;
+  background: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+.tab-btn:hover {
+  color: #1e293b;
+  background-color: #f8fafc;
+}
+.tab-btn.active {
+  color: #0f172a;
+  border-bottom-color: #0f172a;
+  font-weight: 600;
+}
+.positive { color: #059669; }
+.negative { color: #dc2626; }
+.neutral  { color: #64748b; }
+
+table tbody tr:hover { background-color: #f8fafc; }
+table tbody tr { border-top: 1px solid #f1f5f9; }
+
+canvas { max-height: 300px; }
